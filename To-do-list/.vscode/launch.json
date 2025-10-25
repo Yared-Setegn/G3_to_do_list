@@ -1,0 +1,56 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "ToDoClient",
+            "request": "launch",
+            "mainClass": "com.todo.ToDoClient",
+            "projectName": "distributed-todo"
+        },
+        {
+            "type": "java",
+            "name": "ToDoServer",
+            "request": "launch",
+            "mainClass": "com.todo.ToDoServer",
+            "projectName": "distributed-todo"
+        },
+        {
+            "type": "java",
+            "name": "ToDoClient(1)",
+            "request": "launch",
+            "mainClass": "ToDoClient",
+            "projectName": "to do_ff5877de"
+        },
+        {
+            "type": "java",
+            "name": "ToDoServer(1)",
+            "request": "launch",
+            "mainClass": "ToDoServer",
+            "projectName": "to do_ff5877de"
+        },
+        {
+            "type": "java",
+            "name": "ToDoClient(2)",
+            "request": "launch",
+            "mainClass": "src.main.java.com.todo.ToDoClient",
+            "projectName": "to do_ff5877de"
+        },
+        {
+            "type": "java",
+            "name": "ToDoServer(2)",
+            "request": "launch",
+            "mainClass": "src.main.java.com.todo.ToDoServer",
+            "projectName": "to do_ff5877de"
+        }
+    ]
+}
